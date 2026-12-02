@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bake &amp; Serve: Cozy Sort — Official Bakery Puzzle Game</title>
+  <meta name="description" content="Sort 7 freshly baked pastries into kraft boxes and serve 5 charming customers across 50 cozy levels. Play the web demo or get ready for Google Play." />
+  <meta name="theme-color" content="#FDF4E7" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-shell">
+      <div class="nav-bar">
+        <a class="brand-link" href="index.html">
+          <span class="brand-badge" aria-hidden="true">🥐</span>
+          <span>Bake &amp; Serve: Cozy Sort</span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link nav-cta" href="../index.html">Play Demo</a>
+        <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-link" href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div class="hero-pills">
+              <span class="pill pill-gold">50 Handcrafted Levels</span>
+              <span class="pill pill-mint">Offline-Friendly Save</span>
+              <span class="pill pill-ok">No Account Required</span>
+            </div>
+            <h1 class="hero-title" id="hero-heading">Bake &amp; Serve: Cozy Sort</h1>
+            <p class="hero-desc">
+              Step behind the warm oak bakery counter! Tap or drag freshly baked pastries from metal trays into kraft packing boxes, build combo fever streaks, and serve smiling guests before the counter fills up.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="../index.html">Play Web Demo</a>
+              <a
+                class="btn btn-gold"
+                id="play-store-link"
+                href="#play-store-link"
+                aria-label="Coming Soon — Get Bake & Serve: Cozy Sort on Google Play"
+              >
+                <span>▶</span>
+                <span>Coming Soon • Get it on Google Play</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-icon-frame media-frame" id="hero-icon-frame">
+              <img
+                src="../play-store-assets/app-icon.png"
+                alt="Bake &amp; Serve: Cozy Sort app icon"
+                onerror="this.parentElement.classList.add('is-fallback')"
+              />
+              <div class="media-fallback" aria-hidden="true">
+                <span style="font-size:44px;line-height:1;">🧁</span>
+                <strong style="font-family:var(--font-display);font-size:14px;">Cozy Sort</strong>
+              </div>
+            </div>
+            <div class="hero-pastry-strip" aria-label="Featured pastries">
+              <span class="pastry-chip">🍩 Donut</span>
+              <span class="pastry-chip">🧁 Cupcake</span>
+              <span class="pastry-chip">🥐 Croissant</span>
+              <span class="pastry-chip">🍓 Tart</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Features -->
+    <section class="section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="pill pill-mint">Inside the Bakery</span>
+          <h2 class="section-title" id="features-heading">Tactile Sorting, Charming Guests &amp; Cozy Upgrades</h2>
+          <p class="section-lead">
+            Every mechanic on the counter is crafted for relaxing single-tap or drag-and-drop puzzle sessions—at home or offline on the go.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🗺️</div>
+            <h3>50 Handcrafted Levels</h3>
+            <p>
+              Progress from welcoming 3-customer mornings to bustling 6-customer rushes across 50 deterministic stages, with milestone stars every 5th level and 1–3 star combo mastery.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🥐</div>
+            <h3>7 Freshly Baked Pastries</h3>
+            <p>Unlock new treats as your bakery grows, sorting boxes of 3 or 4 pastries:</p>
+            <ul class="feature-list">
+              <li>Pink Glazed Donut &amp; Chocolate Cupcake</li>
+              <li>Blueberry Muffin &amp; Cinnamon Swirl Roll</li>
+              <li>Matcha Macaron, Strawberry Tart &amp; Butter Croissant</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">👵</div>
+            <h3>5 Charming Customers</h3>
+            <p>
+              Serve Maya, Chef Barnaby, Leo, Mochi, and VIP guest <strong>Grandma Rose</strong> (appearing from Level 6 onward for +25% bonus coins and +80 score per order).
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">✨</div>
+            <h3>Undo, Mix &amp; Hint Boosters</h3>
+            <p>
+              Keep tricky trays flowing with <strong>Undo</strong> (up to 20 move steps), <strong>Mix</strong> (shuffle trays in place), <strong>Hint</strong> (highlights a smart box move), plus an optional <strong>+1 Packing Box</strong>.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔥</div>
+            <h3>Bakery Shop Upgrades</h3>
+            <p>Spend earned coins and +100 daily gift rewards on permanent kitchen gear:</p>
+            <ul class="feature-list">
+              <li><strong>Golden Oven</strong> (Lv. 1–5): +15% coin tips per level</li>
+              <li><strong>Comfy Stools</strong> (Lv. 1–5): +20% combo fever boost</li>
+              <li><strong>Lucky Whisk</strong> (Lv. 1–3): Free Undo &amp; Shuffle on start</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">💾</div>
+            <h3>Offline-Friendly Local Save &amp; Audio</h3>
+            <p>
+              Saves your levels, stars, coins, upgrades, themes, and sound settings directly on your device via <code>localStorage</code>—with gentle synthesized SFX and a cozy Lo-Fi loop.
+            </p>
+          </article>
+        </div>
+
+        <!-- 3 Bakery Decor Themes -->
+        <div class="counter-stage" style="margin-top: var(--s-24);">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+            <div>
+              <span class="pill pill-gold">3 Unlockable Bakery Themes</span>
+              <h3 style="margin:10px 0 4px;font-family:var(--font-display);font-size:24px;">Customize Your Counter</h3>
+              <p style="margin:0;color:var(--bg-wall-stripe);font-weight:700;">
+                Switch your bakery's wallpaper, counter finish, and HUD accents anytime in the Bakery Shop.
+              </p>
+            </div>
+            <a class="btn btn-secondary" href="../index.html">Try in Web Demo</a>
+          </div>
+
+          <div class="theme-swatch-row">
+            <div class="theme-swatch">
+              <div>
+                <strong style="font-family:var(--font-display);font-size:16px;">Classic Bakery</strong>
+                <div style="font-size:13px;color:var(--ink-secondary);font-weight:700;">Warm vanilla cream &amp; artisan oak</div>
+              </div>
+              <div class="swatch-dots" aria-hidden="true">
+                <span class="swatch-dot" style="background:#FDF4E7;"></span>
+                <span class="swatch-dot" style="background:#A86443;"></span>
+                <span class="swatch-dot" style="background:#D9F2E1;"></span>
+              </div>
+            </div>
+
+            <div class="theme-swatch">
+              <div>
+                <strong style="font-family:var(--font-display);font-size:16px;">Sakura Cafe</strong>
+                <div style="font-size:13px;color:var(--ink-secondary);font-weight:700;">Blossom pastel walls &amp; rosewood trim</div>
+              </div>
+              <div class="swatch-dots" aria-hidden="true">
+                <span class="swatch-dot" style="background:#FFF0F5;"></span>
+                <span class="swatch-dot" style="background:#B5695A;"></span>
+                <span class="swatch-dot" style="background:#FCE7F3;"></span>
+              </div>
+            </div>
+
+            <div class="theme-swatch">
+              <div>
+                <strong style="font-family:var(--font-display);font-size:16px;">Midnight Patisserie</strong>
+                <div style="font-size:13px;color:var(--ink-secondary);font-weight:700;">Cozy espresso wood &amp; mint bakehouse</div>
+              </div>
+              <div class="swatch-dots" aria-hidden="true">
+                <span class="swatch-dot" style="background:#EFE7DA;"></span>
+                <span class="swatch-dot" style="background:#6B4436;"></span>
+                <span class="swatch-dot" style="background:#E2EFE8;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Media Gallery -->
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="pill pill-gold">Press &amp; Store Assets</span>
+          <h2 class="section-title" id="gallery-heading">Media Gallery</h2>
+          <p class="section-lead">
+            Official Google Play Store icon and feature graphic previews for Bake &amp; Serve: Cozy Sort.
+          </p>
+        </div>
+
+        <div class="media-grid">
+          <article class="media-card">
+            <div class="media-frame">
+              <img
+                src="../play-store-assets/app-icon.png"
+                alt="Bake &amp; Serve: Cozy Sort 512x512 App Icon"
+                onerror="this.parentElement.classList.add('is-fallback')"
+              />
+              <div class="media-fallback">
+                <span style="font-size:48px;line-height:1;">🍩</span>
+                <strong style="font-family:var(--font-display);font-size:18px;">App Icon Preview</strong>
+                <span style="font-size:13px;color:var(--ink-secondary);font-weight:700;">
+                  Place <code>app-icon.png</code> in <code>play-store-assets/</code>
+                </span>
+              </div>
+            </div>
+            <div class="media-caption">
+              <strong>Play Store App Icon</strong>
+              <span>512 × 512 px showcase</span>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div class="media-frame is-banner">
+              <img
+                src="../play-store-assets/feature-banner.png"
+                alt="Bake &amp; Serve: Cozy Sort 1024x500 Feature Banner"
+                onerror="this.parentElement.classList.add('is-fallback')"
+              />
+              <div class="media-fallback">
+                <span style="font-size:48px;line-height:1;">🥐🧁🍓</span>
+                <strong style="font-family:var(--font-display);font-size:18px;">Feature Graphic Banner</strong>
+                <span style="font-size:13px;color:var(--ink-secondary);font-weight:700;">
+                  Place <code>feature-banner.png</code> in <code>play-store-assets/</code>
+                </span>
+              </div>
+            </div>
+            <div class="media-caption">
+              <strong>Play Store Feature Banner</strong>
+              <span>1024 × 500 px hero graphic</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support & Contact Section -->
+    <section class="section" id="support" aria-labelledby="support-heading">
+      <div class="container">
+        <div class="support-card">
+          <div>
+            <span class="pill pill-ok">Player Support &amp; Policies</span>
+            <h2 class="section-title" id="support-heading" style="margin-top:10px;">Need Help at the Bakery Counter?</h2>
+            <p class="section-lead" style="margin-top:8px;">
+              Have a question about local save backups, boosters, audio settings, or privacy? Check our FAQ and legal pages or reach out to player support at
+              <a href="mailto:[support@yourdomain.com]"><code>[support@yourdomain.com]</code></a>.
+            </p>
+          </div>
+          <div class="support-actions">
+            <a class="btn btn-primary" href="terms.html#faq">Player Support FAQ</a>
+            <a class="btn btn-secondary" href="privacy-policy.html">Privacy Policy</a>
+            <a class="btn btn-secondary" href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">🥐 Bake &amp; Serve: Cozy Sort</div>
+          <p class="footer-note">
+            Cozy pastry-sorting puzzle game. Progress is stored locally on your device—no account sign-up needed.
+          </p>
+        </div>
+        <div class="footer-links" aria-label="Footer links">
+          <a class="footer-link" href="../index.html">Play Web Demo</a>
+          <a class="footer-link" href="privacy-policy.html">Privacy Policy</a>
+          <a class="footer-link" href="terms.html">Terms &amp; FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> [Developer / Studio Name]. All rights reserved.</span>
+        <span>Support: [support@yourdomain.com]</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('nav-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        nav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            if (window.innerWidth < 768) {
+              nav.classList.remove('is-open');
+              toggle.setAttribute('aria-expanded', 'false');
+            }
+          });
+        });
+      }
+      var yearEl = document.getElementById('footer-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>

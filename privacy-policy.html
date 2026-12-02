@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Privacy Policy — Bake &amp; Serve: Cozy Sort</title>
+  <meta name="description" content="Official Privacy Policy for Bake & Serve: Cozy Sort. Learn how local game progress is stored and how optional third-party ad or portal SDKs operate." />
+  <meta name="theme-color" content="#FDF4E7" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-shell">
+      <div class="nav-bar">
+        <a class="brand-link" href="index.html">
+          <span class="brand-badge" aria-hidden="true">🥐</span>
+          <span>Bake &amp; Serve: Cozy Sort</span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="index.html#features">Features</a>
+        <a class="nav-link nav-cta" href="../index.html">Play Demo</a>
+        <a class="nav-link" href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+        <a class="nav-link" href="terms.html">Terms &amp; FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="legal-layout">
+        <div class="legal-hero">
+          <span class="pill pill-mint">Google Play &amp; Web Policy</span>
+          <h1>Privacy Policy</h1>
+          <p style="margin:0 0 12px;color:var(--ink-secondary);font-weight:700;">
+            For <strong>Bake &amp; Serve: Cozy Sort</strong> (Web &amp; Android)
+          </p>
+          <div class="legal-meta">
+            <span><strong>Effective Date:</strong> [Effective Date]</span>
+            <span><strong>Publisher:</strong> [Developer / Studio Name]</span>
+            <span><strong>Contact:</strong> <a href="mailto:[support@yourdomain.com]">[support@yourdomain.com]</a></span>
+          </div>
+        </div>
+
+        <!-- Developer Checklist Note -->
+        <aside class="checklist-callout" aria-label="Developer Checklist Note">
+          <h2>[DEVELOPER CHECKLIST NOTE] — Customize Before Publishing in Play Console</h2>
+          <p style="margin:0;">
+            Before submitting this Privacy Policy URL in Google Play Console (App Content &rarr; Privacy Policy), replace the following <strong>3 placeholders</strong> across this site with your real details, and remove this notice box:
+          </p>
+          <ul>
+            <li><code>[Developer / Studio Name]</code> — Your legal name or studio name shown on Google Play.</li>
+            <li><code>[support@yourdomain.com]</code> — Your monitored player support and privacy contact email.</li>
+            <li><code>[Effective Date]</code> — The date this policy goes live (for example, <code>December 2, 2026</code>).</li>
+          </ul>
+        </aside>
+
+        <section class="legal-section" aria-labelledby="pp-overview">
+          <h2 id="pp-overview">1. Overview &amp; No Account Required</h2>
+          <p>
+            <strong>[Developer / Studio Name]</strong> (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) respects your privacy.
+            <strong>Bake &amp; Serve: Cozy Sort</strong> is designed as a cozy, offline-friendly pastry sorting puzzle game that you can play immediately without creating an account, logging in, or submitting personal details to us.
+          </p>
+          <p>
+            We do <strong>not</strong> run our own user-profile servers, and we do <strong>not</strong> directly collect your name, email address, phone number, contacts, photos, microphone recordings, or precise GPS location.
+          </p>
+        </section>
+
+        <section class="legal-section" aria-labelledby="pp-local-storage">
+          <h2 id="pp-local-storage">2. Data Stored Locally on Your Device</h2>
+          <p>
+            To save your bakery progress between play sessions, the game stores state locally on your own device using browser or Android WebView <code>localStorage</code> under the storage key <code>bake_serve_cozy_sort_v1</code>. This data stays on your device and is not transmitted to developer-operated servers.
+          </p>
+
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Saved Field</th>
+                  <th>Purpose in Game</th>
+                  <th>Where Stored</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>currentLevel</code>, <code>highestUnlockedLevel</code>, <code>levelStars</code></td>
+                  <td>Remembers your progress across Levels 1–50 and 1–3 star ratings.</td>
+                  <td>On-device <code>localStorage</code></td>
+                </tr>
+                <tr>
+                  <td><code>coins</code> &amp; <code>dailyRewardLastClaim</code></td>
+                  <td>Tracks virtual coins earned and whether today&rsquo;s +100 daily gift was claimed.</td>
+                  <td>On-device <code>localStorage</code></td>
+                </tr>
+                <tr>
+                  <td><code>boosters</code> (<code>undo</code>, <code>shuffle</code>, <code>hint</code>)</td>
+                  <td>Saves your available Undo, Mix (Shuffle), and Hint booster counts.</td>
+                  <td>On-device <code>localStorage</code></td>
+                </tr>
+                <tr>
+                  <td><code>upgrades</code> (<code>goldenOven</code>, <code>comfyStools</code>, <code>luckyWhisk</code>)</td>
+                  <td>Remembers your Bakery Shop upgrade levels.</td>
+                  <td>On-device <code>localStorage</code></td>
+                </tr>
+                <tr>
+                  <td><code>unlockedThemes</code> &amp; <code>activeTheme</code></td>
+                  <td>Saves unlocked themes (Classic Bakery, Sakura Cafe, Midnight Patisserie).</td>
+                  <td>On-device <code>localStorage</code></td>
+                </tr>
+                <tr>
+                  <td><code>audio</code> (<code>sfx</code>, <code>music</code>)</td>
+                  <td>Remembers your sound effects and background Lo-Fi music toggle preferences.</td>
+                  <td>On-device <code>localStorage</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="legal-section" aria-labelledby="pp-third-party">
+          <h2 id="pp-third-party">3. Third-Party Advertising &amp; Portal SDKs</h2>
+          <p>
+            Depending on where you play <strong>Bake &amp; Serve: Cozy Sort</strong>, the app includes a portal/ad bridge (<code>PortalSDKBridge</code>) that supports optional third-party SDKs to display midgame ad breaks or user-initiated rewarded ads (such as doubling level-win coins, reviving a full counter, adding a <code>+1 Box</code>, or refilling Undo/Mix/Hint boosters). When played offline or in standalone local mode, no ad network is contacted.
+          </p>
+
+          <h3>A. Google AdMob (Optional for Android / Google Play Builds)</h3>
+          <p>
+            Android builds distributed through Google Play may integrate <strong>Google AdMob</strong> to serve optional rewarded ads or occasional interstitial ads. If enabled in your build, Google AdMob and its advertising partners may automatically collect and process device identifiers (such as the Android Advertising ID), IP address, general device/app interaction signals, and diagnostic information to deliver, cap, and measure ads and prevent fraud.
+          </p>
+          <ul>
+            <li>
+              Google Privacy &amp; Terms:
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+            </li>
+            <li>
+              How Google uses data when you use partner apps:
+              <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+            </li>
+          </ul>
+
+          <h3>B. Web Portal SDKs (CrazyGames &amp; GameDistribution)</h3>
+          <p>
+            When hosted on web gaming portals, the game may load the <strong>CrazyGames SDK v3</strong> (<code>sdk.crazygames.com/crazygames-sdk-v3.js</code>) or the <strong>GameDistribution SDK</strong> (<code>html5.api.gamedistribution.com/main.min.js</code>). When active on those portals, the portal provider may use cookies, local storage, or device signals in accordance with their own privacy policies:
+          </p>
+          <ul>
+            <li>
+              CrazyGames Privacy Policy:
+              <a href="https://www.crazygames.com/privacy-policy" target="_blank" rel="noopener noreferrer">https://www.crazygames.com/privacy-policy</a>
+            </li>
+            <li>
+              GameDistribution Privacy Policy:
+              <a href="https://gamedistribution.com/privacy-policy" target="_blank" rel="noopener noreferrer">https://gamedistribution.com/privacy-policy</a>
+            </li>
+          </ul>
+
+          <h3>C. Google Fonts (Typography)</h3>
+          <p>
+            Web builds load the <em>Fredoka</em> and <em>Nunito</em> typefaces from Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>). Your browser sends a standard web request (such as IP address and User-Agent) to Google&rsquo;s font servers when fetching font files unless fonts are cached or bundled offline.
+          </p>
+        </section>
+
+        <section class="legal-section" aria-labelledby="pp-audio">
+          <h2 id="pp-audio">4. Audio &amp; Device Permissions</h2>
+          <p>
+            Sound effects and background music are generated locally on your device using the standard Web Audio API (<code>AudioEngine</code>). The game does <strong>not</strong> access your microphone, camera, contacts, or local files. Audio is automatically muted whenever an ad break plays.
+          </p>
+        </section>
+
+        <section class="legal-section" aria-labelledby="pp-retention">
+          <h2 id="pp-retention">5. Data Retention &amp; How to Delete Your Data</h2>
+          <p>
+            Because your game save is stored locally on your own device under <code>bake_serve_cozy_sort_v1</code>, you have full control over it at any time:
+          </p>
+          <ul>
+            <li>
+              <strong>In-Game Reset:</strong> Open the <strong>Pause</strong> menu during gameplay and tap <strong>Reset Progress</strong>. This immediately clears your saved levels, coins, upgrades, and themes and resets <code>bake_serve_cozy_sort_v1</code> to a fresh state.
+            </li>
+            <li>
+              <strong>Browser Clear Data:</strong> In web browsers, you can clear site data or <code>localStorage</code> for the game&rsquo;s origin.
+            </li>
+            <li>
+              <strong>Android App Uninstall / Clear Storage:</strong> On Android devices, clearing the app&rsquo;s storage in System Settings or uninstalling the app permanently removes all local save data.
+            </li>
+          </ul>
+          <p>
+            Any data processed independently by third-party ad networks (such as Google AdMob or a web portal) is retained according to their respective retention schedules.
+          </p>
+        </section>
+
+        <section class="legal-section" aria-labelledby="pp-children">
+          <h2 id="pp-children">6. Children&rsquo;s Privacy</h2>
+          <p>
+            <strong>Bake &amp; Serve: Cozy Sort</strong> does not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your region). We do not operate user accounts, chat rooms, or leaderboards that expose personal details.
+          </p>
+          <p>
+            If an Android build serves ads via Google AdMob and is distributed in regions or categories subject to child-directed rules (such as COPPA or Google Play Families policies), ad requests should be configured for non-personalized, family-appropriate ad treatment. Parents or guardians with questions may contact us at <a href="mailto:[support@yourdomain.com]"><code>[support@yourdomain.com]</code></a>.
+          </p>
+        </section>
+
+        <section class="legal-section" aria-labelledby="pp-rights">
+          <h2 id="pp-rights">7. Your Privacy Rights (GDPR / UK / CCPA Summary)</h2>
+          <p>
+            Depending on your jurisdiction (such as the European Economic Area, the United Kingdom, or California under the CCPA/CPRA), you may have rights regarding personal information, including the right to know what data is processed, request deletion, opt out of personalized advertising, or withdraw consent where applicable.
+          </p>
+          <ul>
+            <li>
+              <strong>Manage Save Data:</strong> Delete or reset your local game data anytime using the in-game <strong>Reset Progress</strong> button or by uninstalling the app.
+            </li>
+            <li>
+              <strong>Ad Personalization Controls:</strong> On Android, you can reset or limit ad personalization in <em>Settings &rarr; Google &rarr; Ads</em> (or <em>Privacy &rarr; Ads</em>). On the web, manage cookie/consent preferences through the portal&rsquo;s consent dialog or browser settings.
+            </li>
+            <li>
+              <strong>Direct Requests:</strong> Because we do not hold user accounts or server-side profiles, please email <a href="mailto:[support@yourdomain.com]"><code>[support@yourdomain.com]</code></a> if you need assistance with any privacy question.
+            </li>
+          </ul>
+        </section>
+
+        <section class="legal-section" aria-labelledby="pp-contact">
+          <h2 id="pp-contact">8. Changes &amp; Contact Information</h2>
+          <p>
+            We may update this Privacy Policy if new game features or third-party SDK integrations are added. Any updates will be posted on this page with an updated <strong>Effective Date</strong>.
+          </p>
+          <p>
+            <strong>Publisher:</strong> [Developer / Studio Name]<br />
+            <strong>Support &amp; Privacy Email:</strong> <a href="mailto:[support@yourdomain.com]">[support@yourdomain.com]</a>
+          </p>
+          <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px;">
+            <a class="btn btn-secondary" href="index.html">Back to Home</a>
+            <a class="btn btn-secondary" href="terms.html">Terms &amp; Player FAQ</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">🥐 Bake &amp; Serve: Cozy Sort</div>
+          <p class="footer-note">
+            Official Privacy Policy for Web &amp; Google Play builds.
+          </p>
+        </div>
+        <div class="footer-links" aria-label="Footer links">
+          <a class="footer-link" href="index.html">Home</a>
+          <a class="footer-link" href="../index.html">Play Web Demo</a>
+          <a class="footer-link" href="terms.html">Terms &amp; FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> [Developer / Studio Name]. All rights reserved.</span>
+        <span>Support: [support@yourdomain.com]</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('nav-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+      var yearEl = document.getElementById('footer-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>
